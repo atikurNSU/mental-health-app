@@ -49,3 +49,7 @@ Owner: [atikurNSU](https://github.com/atikurNSU)
 **This is not medical advice.** If you are in danger or might hurt yourself in Bangladesh, call 999.
 
 The journal is stored as plain text in the database file on your computer, so anyone who can open that file can read it.
+
+## License
+
+[MIT](LICENSE)
